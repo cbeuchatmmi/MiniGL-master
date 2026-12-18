@@ -13,7 +13,7 @@ void main() {
 
     vec3 colorText = texture(Texture, texcoord).xyz;
 
-    vec3 TextFlout = textureLod(Texture,texcoord,7).xyz;
+    vec3 TextFlout = textureLod(Texture,texcoord,5).xyz;
     
 
     vec3 normal = normalize(normalVS);
